@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack BMI Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🏋️ FitTrack BMI Calculator</h1>
+
+        <p class="subtitle">
+            Calculate your Body Mass Index instantly
+        </p>
+
+        <input type="number" id="weight" placeholder="Enter Weight (kg)">
+
+        <input type="number" id="height" placeholder="Enter Height (cm)">
+
+        <div class="buttons">
+            <button onclick="calculateBMI()">Calculate BMI</button>
+            <button class="reset-btn" onclick="resetBMI()">Reset</button>
+        </div>
+
+        <div id="result-card" class="result-card">
+
+            <div id="result"></div>
+
+            <div class="meter">
+                <div id="progress"></div>
+            </div>
+
+            <p id="tip"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
